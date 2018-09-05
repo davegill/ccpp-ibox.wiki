@@ -62,7 +62,7 @@ mkdir bin && cd bin
 make
 ```
 
-## Running the test model with the CCPP framework
+#### Running the test model with the CCPP framework ####
 1. Run the job
 ```
 ./phystest
