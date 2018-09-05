@@ -50,8 +50,11 @@ mkdir bin && cd bin
 ```
 
 5. Invoke cmake on the source code to build.
+
 ```cmake ../src``` (without threading/OpenMP)
+
 ```cmake -DOPENMP=1 ../src``` (with threading/OpenMP)
+
   For extensive debugging output, add `-DCMAKE_BUILD_TYPE=Debug` to the `cmake` command.
 
 6. Compile. Add `VERBOSE=1` to obtain more information on the build process.
