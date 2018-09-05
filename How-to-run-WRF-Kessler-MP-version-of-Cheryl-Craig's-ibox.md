@@ -13,7 +13,7 @@ git checkout wrf-devel
 
 3. Install the external libraries
 ```
-./manage_externals/checkout_externals
+manage_externals/checkout_externals
 ```
 and, if asked, enter your github credentials again. (It may ask for this a number of times)
 
