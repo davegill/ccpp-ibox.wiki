@@ -63,7 +63,11 @@ make
 ```
 
 #### Running the test model with the CCPP framework ####
-1. Run the job
+1. Run the job (is able to give bit identical results, but the original data
+must be manufactured with the same machine, compiler, optimization, etc.). This
+is for GNU/6.2.0, unoptimized, Darwin.
 ```
+cp ../../TEST_DATA/wrf_kessler_* .
 ./phystest
+cmp fort.18 wrf_kessler_output.txt
 ```
