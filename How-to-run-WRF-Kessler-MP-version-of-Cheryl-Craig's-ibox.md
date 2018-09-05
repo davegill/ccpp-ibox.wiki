@@ -20,7 +20,7 @@ and, if asked, enter your github credentials again. (It may ask for this a numbe
 #### Building and Compiling the SCM with CCPP ####
 1. Run the CCPP prebuild script to generate physics caps and makefile segments.
 ```
-./ccpp-framework/scripts/ccpp_prebuild.py --model=phystest
+ccpp-framework/scripts/ccpp_prebuild.py --model=phystest
 ```
 Note: add `--debug` to see the full output of the script.
 
